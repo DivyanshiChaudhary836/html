@@ -4,24 +4,40 @@
   <title>forms</title>
 </head>
 <body>
-  <h2 align="center">student registration form</h2>
-  <form action="" method="get">
-    enter your name:<br>
-    <input align="center" type="text" name="username" placeholder="full name"><br>
-    enter your admission no:<br>
-    <input align="center" type="text" name="adm_no" placeholder="admission number"><br>
-    enter your course name:<br>
-    <input type="checkbox" name="course" value="B Tech">Btech<br>
-    <input type="checkbox" name="course" value="MCA"> MCA<br>
-    <input type="checkbox" name="course" value="MBA"> MBA<br>
-    enter your college name:<br>
-    <input align="center" type="text" name="college" placeholder="college name"><br>
-    enter your section:<br>
-    <input align="center" type="radio" name="section" value="A"> AIML<br>
-    <input align="center" type="radio" name="section" value="B"> CSE<br>
-    <input align="center" type="radio" name="section" value="C"> ECE<br>
-    <input type="submit">
-
+  <h2 style="text-align:center;">Student Registration Form</h2>
+  <hr>
+  <form action="submit.html" method="post">
+    <label>Full Name:
+    <input type="text" name="username" placeholder="Enter your full name"></label>
+    <br><br>
+    <label>Email:
+    <input type="email" name="email" placeholder="enter your email: "></label>
+    <br><br>
+    <label>Password:
+      <input type="password" name="password" placeholder="Enter your password: ">
+    </label>
+    <br><br>
+    <label>Gender:
+    <input type="radio" name="Male" value="Male">Male
+    <input type="radio" name="Female" value="Female">Female
+    <input type="radio" name="Other" value="other">other<br></label>
+     <label>Course:
+      <select name="Course" style="width: 100px;">
+        <option value="B.tech">B.tech</option>
+        <option value="MCA">MCA</option>
+        <option value="MBA">MBA</option>
+      </select>
+     </label>
+     <br><br>
+    <label>Contact number:<span style="text-align: left; color: red;">*</span>
+    <input type="tel" name="contact number" placeholder="Please enter your contact number" style="width: 250px;" required></label>
+    <br><br>
+    <label>Permanent Address
+      <div><textarea rows="3">Enter your Address</textarea></div>
+    </label>
+    <br>
+    <input type="submit" value="Register">
+    <input type="reset" value="Clear"
   </form>
 </body>
 </html>
